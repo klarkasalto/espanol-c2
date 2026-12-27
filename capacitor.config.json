@@ -1,0 +1,8 @@
+{
+  "appId": "com.neurolab.espanol",
+  "appName": "Español C2",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
